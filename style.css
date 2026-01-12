@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dw-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.dw-watch {
+    width: min(90vw, 520px);
+    aspect-ratio: 520 / 180;
+    padding: 8px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff6fae, #ffcc70);
+    position: relative;
+}
+
+.dw-screen {
+    width: 100%;
+    height: 100%;
+    background: black;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.dw-time {
+    font-size: clamp(48px, 10vw, 90px);
+    letter-spacing: 6px;
+    color: #ffb6c1;
+    font-family: 'Courier New', monospace;
+}
+
+.dw-ampm {
+    position: absolute;
+    right: 20px;
+    bottom: 18px;
+    font-size: clamp(14px, 3vw, 22px);
+    color: #ffb6c1;
+}
+
+.dw-label {
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: #999;
+    background: black;
+    padding: 0 8px;
+}
